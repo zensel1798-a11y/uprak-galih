@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Nusantara Jaya</title>
+<style>
+:root{--navy:#102b46;--gold:#d7ad62;--cream:#f7f4ee;--ink:#203040;--muted:#6c7b88}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--ink)}
+header{background:#0c253c;color:white;position:sticky;top:0;z-index:5}.nav{max-width:1150px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font:bold 22px Georgia,serif}.brand span,footer strong{color:var(--gold)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#e8eef3;text-decoration:none;font-size:14px;padding:5px 0}nav a.active,nav a:hover{color:var(--gold)}
+.page{display:none}.page.active{display:block}
+.hero{min-height:470px;background:linear-gradient(90deg,#071c2fe0,#071c2f40),url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:white}
+.hero-inner{max-width:1150px;margin:auto;width:100%;padding:60px 22px}.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:3px;font-size:12px;text-transform:uppercase}
+h1{font:bold clamp(38px,6vw,64px)/1.08 Georgia,serif;max-width:680px}h2{font:bold 34px Georgia,serif;color:var(--navy)}.hero p{line-height:1.7;max-width:570px}
+.btn{display:inline-block;border:0;background:var(--gold);color:#142b3e;padding:13px 20px;border-radius:5px;font-weight:bold;text-decoration:none;cursor:pointer}
+.action-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:8px;padding:11px 17px;border-radius:7px;background:linear-gradient(135deg,#dcb66d,#c9953f);color:#102b46;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.2px;box-shadow:0 4px 10px #102b4620;transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.action-link:hover{transform:translateY(-2px);box-shadow:0 7px 16px #102b4630;filter:brightness(1.05)}
+.action-link .arrow{font-size:18px;line-height:12px}
+
+.wrap{max-width:1150px;margin:auto;padding:55px 22px}.section-head{text-align:center;margin-bottom:30px}.section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.room,.panel{background:white;border-radius:10px;overflow:hidden;box-shadow:0 8px 25px #102b4610}.room img{width:100%;height:205px;object-fit:cover}.room-body{padding:20px}.room h3{font: bold 22px Georgia,serif;color:var(--navy)}.room p{color:var(--muted);line-height:1.5}.price{font-weight:bold;color:#9b712e}
+.panel{padding:28px;max-width:850px;margin:auto}.booking-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:bold;color:#435464}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d8e0e6;border-radius:5px;font:inherit}.notice{padding:13px;background:#f7f0e3;border-left:4px solid var(--gold);font-size:13px;line-height:1.5;color:#5d4b2e;margin:15px 0}
+.wifi{background:linear-gradient(135deg,#102b46,#1c5278);color:white;border-radius:14px;padding:32px;max-width:850px;margin:auto}.wifi h2{color:white}.wifi p{color:#d7e2ea;line-height:1.6}.wifi label{color:white}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:760px}th,td{text-align:left;padding:13px;border-bottom:1px solid #e8edf0;font-size:13px}th{background:#f2f5f7}
+footer{background:#0c253c;color:#d8e2e9;padding:30px;text-align:center;font-size:13px}.adminbar{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.cards{grid-template-columns:1fr 1fr}}@media(max-width:560px){.nav{align-items:flex-start;flex-direction:column}.cards,.booking-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.wrap{padding:40px 16px}.panel{padding:20px}}
+</style></head><body>
+<header><div class="nav"><div class="brand">HOTEL <span>NUSANTARA JAYA</span></div><nav>
+<a href="#home" data-page="home" class="active">Home page</a><a href="#rooms" data-page="rooms">Room</a><a href="#booking" data-page="booking">Book a Room</a><a href="#wifi" data-page="wifi">WiFi</a><a href="#admin" data-page="admin">Admin Login</a>
+</nav></div></header>
+
+<main>
+<section id="home" class="page active">
+<div class="hero"><div class="hero-inner"><div class="eyebrow">Kenyamanan dalam setiap perjalanan</div><h1>Selamat Datang di Hotel Nusantara Jaya</h1><p>Nikmati pengalaman menginap yang nyaman, pelayanan ramah, dan fasilitas pilihan untuk perjalanan bisnis maupun liburan Anda.</p><button class="btn" data-go="booking">Pesan Kamar Sekarang</button></div></div>
+<div class="wrap"><div class="section-head"><div class="eyebrow">Hotel Nusantara Jaya</div><h2>Pengalaman Menginap yang Nyaman</h2><p>Pilih kamar, lakukan reservasi, dan nikmati akses internet untuk tamu hotel.</p></div><div class="cards">
+<article class="room"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80"><div class="room-body"><h3>Kamar Nyaman</h3><p>Pilihan kamar untuk kebutuhan perjalanan Anda.</p><a class="action-link" href="#rooms" data-page="rooms">Lihat Kamar <span class="arrow">›</span></a></div></article>
+<article class="room"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80"><div class="room-body"><h3>Reservasi Mudah</h3><p>Isi formulir pemesanan kamar melalui website.</p><a class="action-link" href="#booking" data-page="booking">Pesan Kamar <span class="arrow">›</span></a></div></article>
+<article class="room"><img src="https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=900&q=80"><div class="room-body"><h3>WiFi Tamu</h3><p>Gunakan voucher WiFi dari resepsionis.</p><a class="action-link" href="#wifi" data-page="wifi">Informasi WiFi <span class="arrow">›</span></a></div></article></div></div>
+</section>
+
+<section id="rooms" class="page"><div class="wrap"><div class="section-head"><div class="eyebrow">Pilihan akomodasi</div><h2>Kamar Pilihan Kami</h2><p>Pilih tipe kamar yang sesuai dengan kebutuhan menginap Anda.</p></div><div class="cards">
+<article class="room"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80"><div class="room-body"><h3>Standard Room</h3><p>Kamar nyaman dengan fasilitas dasar.</p><div class="price">Rp350.000 / malam</div><p><button class="btn" data-go="booking">Pesan kamar</button></p></div></article>
+<article class="room"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80"><div class="room-body"><h3>Deluxe Room</h3><p>Ruang lebih luas dengan fasilitas tambahan.</p><div class="price">Rp550.000 / malam</div><p><button class="btn" data-go="booking">Pesan kamar</button></p></div></article>
+<article class="room"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80"><div class="room-body"><h3>Suite Room</h3><p>Pengalaman menginap premium.</p><div class="price">Rp850.000 / malam</div><p><button class="btn" data-go="booking">Pesan kamar</button></p></div></article></div></div></section>
+
+<section id="booking" class="page"><div class="wrap"><div class="section-head"><div class="eyebrow">Reservasi mudah</div><h2>Pesan Kamar</h2><p>Isi data berikut untuk membuat reservasi kamar.</p></div><div class="panel"><form id="bookingForm" class="booking-grid">
+<div class="field"><label>Nama lengkap</label><input name="nama" required maxlength="80"></div><div class="field"><label>Nomor telepon</label><input name="telepon" required type="tel" maxlength="20"></div>
+<div class="field"><label>Email (opsional)</label><input name="email" type="email"></div><div class="field"><label>Tipe kamar</label><select name="tipe" required><option value="">Pilih kamar</option><option>Standard Room</option><option>Deluxe Room</option><option>Suite Room</option></select></div>
+<div class="field"><label>Tanggal check-in</label><input id="checkin" name="checkin" type="date" required></div><div class="field"><label>Tanggal check-out</label><input id="checkout" name="checkout" type="date" required></div>
+<div class="field"><label>Jumlah tamu</label><input name="jumlah" type="number" min="1" max="8" value="1" required></div><div class="field"><label>Metode pembayaran</label><select name="metode"><option>Bayar di hotel</option><option>Transfer bank (konfirmasi manual)</option></select></div>
+<div class="field full"><label>Catatan tambahan</label><textarea name="catatan" rows="3"></textarea></div><div class="field full"><div class="notice">Reservasi demo tersimpan pada browser perangkat ini.</div><button class="btn" type="submit">Simpan Reservasi</button><p id="bookingMsg"></p></div></form></div></div></section>
+
+<section id="wifi" class="page"><div class="wrap"><div class="wifi"><div class="eyebrow">Internet untuk tamu</div><h2>Hotel WiFi Login</h2><p>Masukkan username dan password voucher WiFi yang diberikan oleh resepsionis.</p>
+<!-- Untuk MikroTik: jadikan halaman ini sebagai login.html pada folder Hotspot. -->
+<div style="background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:9px;padding:22px;margin-top:22px">
+<strong style="display:block;font-size:18px;line-height:1.5;color:#fff">Jika ingin menggunakan WiFi hotel hubungi resepsionis hotel kami.</strong>
+<div style="display:flex;align-items:center;gap:9px;margin-top:14px;color:#fff;font-size:16px;font-weight:bold">
+<svg aria-label="WhatsApp" role="img" viewBox="0 0 24 24" width="25" height="25" xmlns="http://www.w3.org/2000/svg" style="flex:none;fill:#25D366"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.1 0C5.55 0 .22 5.33.22 11.88c0 2.09.55 4.13 1.6 5.93L.12 24l6.34-1.66a11.9 11.9 0 0 0 5.64 1.43h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.23-6.15-3.47-8.41ZM12.11 21.75h-.01a9.88 9.88 0 0 1-5.03-1.37l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89a9.82 9.82 0 0 1 7 2.9 9.82 9.82 0 0 1 2.9 7c0 5.46-4.44 9.9-9.89 9.9Zm5.43-7.41c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.49-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
+<span>Kontak resepsionis: 083857150362</span>
+</div>
+</div></div></div></section>
+
+<section id="admin" class="page"><div class="wrap"><div class="section-head"><div class="eyebrow">Area khusus pengelola</div><h2>Hotel Admin</h2><p>Login untuk melihat dan mengelola data reservasi pelanggan.</p></div><div class="panel" style="max-width:480px"><h2 style="font-size:27px">Admin Login</h2><form id="loginForm" class="booking-grid">
+<div class="field full"><label>Username</label><input id="username" required autocomplete="username" placeholder="Admin username"></div><div class="field full"><label>Password</label><input id="password" type="password" required autocomplete="current-password" placeholder="Admin password"></div>
+<div class="field full"><button class="btn" type="submit">Login to Dashboard</button><p id="loginMsg" style="color:#a33"></p></div></form></div></div></section>
+
+<section id="dashboard" class="page"><div class="wrap"><div class="adminbar"><div><div class="eyebrow">Dashboard pengelola</div><h2>Data Pelanggan & Reservasi</h2><p style="color:var(--muted)">Daftar reservasi yang masuk melalui halaman pemesanan.</p></div><div><button class="btn" id="export">Ekspor CSV</button> <button class="btn" id="logout" style="background:#e3e9ed">Logout</button></div></div>
+<div class="panel" style="max-width:none;margin-top:22px"><div class="table-wrap"><table><thead><tr><th>Nama</th><th>Telepon</th><th>Email</th><th>Kamar</th><th>Check-in</th><th>Check-out</th><th>Tamu</th><th>Pembayaran</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div><p style="text-align:right"><button class="btn" id="clear" style="background:#eee;color:#8b3c35">Hapus semua data demo</button></p></div></div></section>
+</main>
+<footer><strong>HOTEL NUSANTARA JAYA</strong><br>Tempat nyaman untuk setiap perjalanan.<br>© 2026 Hotel Nusantara Jaya</footer>
+
+<script>
+const KEY='hnj_demo_bookings_v1', ADMIN_USER='Hotel NJ', ADMIN_PASS='HotelJayaJaya';
+function showPage(id){
+ if(id==='dashboard' && sessionStorage.getItem('hnj_admin_demo_session')!=='active') id='admin';
+ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
+ document.querySelectorAll('nav a[data-page]').forEach(a=>a.classList.toggle('active',a.dataset.page===id || (id==='dashboard'&&a.dataset.page==='admin')));
+ if(id==='dashboard') renderRows();
+ window.scrollTo(0,0);
+}
+function go(id){location.hash=id;showPage(id)}
+document.querySelectorAll('[data-page]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(a.dataset.page)}));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+window.addEventListener('hashchange',()=>showPage(location.hash.slice(1)||'home'));
+showPage(location.hash.slice(1)||'home');
+
+document.getElementById('bookingForm').addEventListener('submit',e=>{
+ e.preventDefault();const f=e.currentTarget,ci=f.checkin.value,co=f.checkout.value;
+ if(co<=ci){document.getElementById('bookingMsg').textContent='Check-out harus setelah check-in.';return}
+ const x={nama:f.nama.value.trim(),telepon:f.telepon.value.trim(),email:f.email.value.trim(),tipe:f.tipe.value,checkin:ci,checkout:co,jumlah:f.jumlah.value,metode:f.metode.value,catatan:f.catatan.value,dibuat:new Date().toISOString()};
+ const d=JSON.parse(localStorage.getItem(KEY)||'[]');d.push(x);localStorage.setItem(KEY,JSON.stringify(d));f.reset();document.getElementById('bookingMsg').textContent='Reservasi berhasil dicatat. Silakan konfirmasi kepada resepsionis.';
+});
+const today=new Date().toISOString().slice(0,10);document.getElementById('checkin').min=today;document.getElementById('checkout').min=today;
+document.getElementById('checkin').addEventListener('change',()=>{const co=document.getElementById('checkout');co.min=document.getElementById('checkin').value;if(co.value<=document.getElementById('checkin').value)co.value=''});
+
+document.getElementById('loginForm').addEventListener('submit',e=>{
+ e.preventDefault();if(document.getElementById('username').value===ADMIN_USER&&document.getElementById('password').value===ADMIN_PASS){sessionStorage.setItem('hnj_admin_demo_session','active');document.getElementById('loginMsg').textContent='';go('dashboard')}else document.getElementById('loginMsg').textContent='Username atau password salah.';
+});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function renderRows(){const r=document.getElementById('rows'),d=JSON.parse(localStorage.getItem(KEY)||'[]');if(!d.length){r.innerHTML='<tr><td colspan="9" style="text-align:center">Belum ada reservasi.</td></tr>';return}r.innerHTML=d.map(x=>`<tr><td>${esc(x.nama)}</td><td>${esc(x.telepon)}</td><td>${esc(x.email||'-')}</td><td>${esc(x.tipe)}</td><td>${esc(x.checkin)}</td><td>${esc(x.checkout)}</td><td>${esc(x.jumlah)}</td><td>${esc(x.metode)}</td><td>Menunggu konfirmasi</td></tr>`).join('')}
+document.getElementById('logout').addEventListener('click',()=>{sessionStorage.removeItem('hnj_admin_demo_session');go('admin')});
+document.getElementById('clear').addEventListener('click',()=>{if(confirm('Hapus semua data reservasi demo?')){localStorage.removeItem(KEY);renderRows()}});
+document.getElementById('export').addEventListener('click',()=>{const d=JSON.parse(localStorage.getItem(KEY)||'[]');if(!d.length){alert('Belum ada data.');return}const c=['nama','telepon','email','tipe','checkin','checkout','jumlah','metode','catatan','dibuat'];const csv=[c.join(','),...d.map(x=>c.map(k=>'"'+String(x[k]??'').replace(/"/g,'""')+'"').join(','))].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8;'}));a.download='data-pelanggan-hotel.csv';a.click();URL.revokeObjectURL(a.href)});
+</script></body></html>
